@@ -245,6 +245,24 @@ ul {
   font-size: 0.85rem;
 }
 
+.art {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 1.5rem;
+  mix-blend-mode: multiply;
+}
+
+.hero .art {
+  max-width: 26rem;
+  margin: 0 auto 2rem;
+}
+
+.closing .art {
+  max-width: 9rem;
+  margin: 0 auto 1.5rem;
+}
+
 .arrives {
   color: var(--arrival);
   font-weight: 500;
@@ -324,7 +342,25 @@ td.price {
   font-weight: 500;
 }
 
-td.arrives {
+td.art {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 1.5rem;
+  mix-blend-mode: multiply;
+}
+
+.hero .art {
+  max-width: 26rem;
+  margin: 0 auto 2rem;
+}
+
+.closing .art {
+  max-width: 9rem;
+  margin: 0 auto 1.5rem;
+}
+
+.arrives {
   color: var(--arrival);
 }
 
@@ -427,6 +463,10 @@ footer.site p {
 
   .sample {
     padding: 1.25rem;
+  }
+
+  .split .art {
+    max-width: 20rem;
   }
 
   td.arrives,
