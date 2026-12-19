@@ -1,0 +1,206 @@
+:root {
+  --ink: #1b2a4a;
+  --text: #16181d;
+  --muted: #555b66;
+  --rule: #d9dce1;
+  --arrival: #2f5d50;
+  --page: #ffffff;
+  --measure: 40rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 112.5%;
+  line-height: 1.55;
+  color: var(--text);
+  background: var(--page);
+  font-variant-numeric: tabular-nums;
+}
+
+body {
+  margin: 0;
+}
+
+a {
+  color: var(--ink);
+}
+
+header.site,
+main > section,
+footer.site {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+header.site {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+
+.name {
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+header.site nav a {
+  margin-left: 1.5rem;
+  text-decoration: none;
+}
+
+header.site nav a:hover {
+  text-decoration: underline;
+}
+
+main > section {
+  padding-top: 3.5rem;
+  padding-bottom: 3.5rem;
+  border-top: 1px solid var(--rule);
+}
+
+main > section.hero {
+  border-top: 0;
+  padding-top: 4rem;
+  padding-bottom: 5rem;
+}
+
+h1 {
+  font-size: clamp(2.2rem, 6vw, 3.6rem);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  margin: 0 0 1.25rem;
+  max-width: 16ch;
+  color: var(--ink);
+}
+
+h2 {
+  font-size: 1.7rem;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  margin: 0 0 1rem;
+}
+
+h3 {
+  font-size: 1rem;
+  margin: 1.75rem 0 0.25rem;
+}
+
+p,
+ol,
+ul,
+dl {
+  max-width: var(--measure);
+  margin: 0 0 1rem;
+}
+
+.lede {
+  font-size: 1.2rem;
+}
+
+.note {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.button {
+  display: inline-block;
+  background: var(--ink);
+  color: #ffffff;
+  padding: 0.8rem 1.4rem;
+  border-radius: 4px;
+  font-weight: 600;
+  text-decoration: none;
+  margin: 0.75rem 0 1rem;
+}
+
+.button:hover,
+.button:focus-visible {
+  background: #0f1a30;
+}
+
+ol.steps {
+  padding-left: 1.25rem;
+}
+
+ol.steps li {
+  margin-bottom: 0.9rem;
+  padding-left: 0.25rem;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: var(--measure);
+  margin: 1.25rem 0 1.5rem;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.65rem 1rem 0.65rem 0;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: top;
+}
+
+th {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+td.arrives {
+  color: var(--arrival);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+td.price {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+ul.plain {
+  list-style: none;
+  padding: 0;
+}
+
+ul.plain li {
+  margin-bottom: 0.75rem;
+}
+
+dl.questions dt {
+  font-weight: 600;
+  margin-top: 1.5rem;
+}
+
+dl.questions dd {
+  margin: 0.25rem 0 0;
+}
+
+footer.site {
+  border-top: 1px solid var(--rule);
+  padding-top: 1.5rem;
+  padding-bottom: 3rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 40rem) {
+  header.site nav a:not(.keep) {
+    display: none;
+  }
+
+  td.arrives,
+  td.price {
+    white-space: normal;
+  }
+}
